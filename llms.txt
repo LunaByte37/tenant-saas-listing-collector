@@ -1,0 +1,19 @@
+# tenant-saas-listing-collector
+
+> A typed Python service that collects SaaS listings for active tenants and queues source work.
+
+## What this repository proves
+
+User outcome: A compact architecture decision record with runnable tenant lifecycle and source collection code.
+Use case: tenant listing aggregation
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `os.environ["INFRAI_API_KEY"]`
+
+Infrai capabilities used: web.search, web.scrape, queue.publish
+Runnable entry points: `run.py`
+Verification sources: `tests/test_saas_listing_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
